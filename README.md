@@ -1,10 +1,21 @@
-## User Story
-Menu Deadline Tugas
+# Routes
 
-## Description
-Fitur untuk membantu mahasiswa melihat dan memantau deadline tugas agar dapat mengerjakan tugas tepat waktu.
+TanStack Start uses **file-based routing**. Every `.tsx` file in this directory
+defines a route. Do **not** create `src/pages/`, `src/routes/_app/index.tsx`, or
+`app/layout.tsx` — those are Next.js / Remix conventions. The only root layout
+is `src/routes/__root.tsx`.
 
-## Acceptance Criteria
-1. Terdapat menu Deadline Tugas di beranda.
-2. Menampilkan nama tugas dan tanggal deadline.
-3. Tugas diurutkan berdasarkan deadline terdekat.
+## Conventions
+
+| File | URL |
+| --- | --- |
+| `index.tsx` | `/` |
+| `about.tsx` | `/about` |
+| `users/index.tsx` | `/users` |
+| `users/$id.tsx` | `/users/:id` (dynamic — bare `$`, no curly braces) |
+| `posts/{-$category}.tsx` | `/posts/:category?` (optional segment) |
+| `files/$.tsx` | `/files/*` (splat — read via `_splat` param, never `*`) |
+| `_layout.tsx` | layout route (renders children via `<Outlet />`) |
+| `__root.tsx` | app shell — wraps every page; preserve `<Outlet />` |
+
+`routeTree.gen.ts` is auto-generated. Don't edit it by hand.
