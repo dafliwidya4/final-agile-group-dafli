@@ -1,10 +1,10 @@
 ## User Story
-Menu Deadline Tugas
+Info Beasiswa
 
 ## Description
-Fitur untuk membantu mahasiswa melihat dan memantau deadline tugas agar dapat mengerjakan tugas tepat waktu.
+Fitur untuk membantu mahasiswa menemukan informasi beasiswa yang dapat digunakan untuk membantu biaya pendidikan.
 
 ## Acceptance Criteria
-1. Terdapat menu Deadline Tugas di beranda.
-2. Menampilkan nama tugas dan tanggal deadline.
-3. Tugas diurutkan berdasarkan deadline terdekat.
+1. Terdapat menu Beasiswa di beranda.
+2. Menampilkan nama beasiswa dan batas pendaftaran.
+3. Terdapat halaman detail yang menampilkan syarat pendaftaran beasiswa.
